@@ -1,6 +1,6 @@
 # 📊 Análise de Dados – Cancelamentos
 
-Este projeto foi desenvolvido, juntamente com a Hashtag Treinaemntos, para praticar análise de dados utilizando *Python*, 
+Este projeto foi desenvolvido, juntamente com a Hashtag Treinamentos, para praticar análise de dados utilizando *Python*, 
 focando em limpeza, exploração e visualização de dados.
 
 ---
